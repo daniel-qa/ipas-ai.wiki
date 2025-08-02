@@ -1,13 +1,13 @@
 # AI 應用規劃師
 
 
-* CNN（卷積神經網絡)
+* **CNN（卷積神經網絡)**
 
 Convolutional Neural Network
 
 CNN主要用於影像處理和物件偵測，因其能有效提取圖像特徵，適合處理高維數據。其他選項不符合CNN的主要應用領域。
 
-* RNN （循環神經網絡）
+* **RNN （循環神經網絡）**
 
 Recurrent Neural Network
 
